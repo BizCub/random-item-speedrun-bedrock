@@ -1,4 +1,4 @@
-pack.name=Random Item Speedrun Resources ${version}
+pack.name=Random Item Speedrun Resources
 pack.description=Translations for Random Item Speedrun.
 commands.ris.menu.description=Open the Random Item Speedrun menu
 commands.ris.start.description=Start a new round
