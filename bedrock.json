@@ -10,6 +10,12 @@
     "@minecraft/server": "2.12.0",
     "@minecraft/server-ui": "2.4.0"
   },
+  "runs": [
+    {
+      "name": "RIS: Update Item Icons",
+      "program": "tools/generate-item-icons.ts"
+    }
+  ],
   "behavior": {
     "uuid": "78ad64ee-55de-4998-adfe-7aeb6c7c2ecc",
     "modules": [
