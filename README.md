@@ -17,3 +17,5 @@ Open `/ris:menu` to browse **Round history**. Select a round to see the item, da
 Open **Settings** in `/ris:menu` to choose **Easy**, **Normal**, **Hard** or **Hardcore**. Each level adds more items to the pool. On Hardcore, you might have to get a mace or a nether star.
 
 Turn on **No repeats** to get a different item each round. Settings apply to everyone in the world starting next round.
+
+<img width="2560" height="1440" alt="menu" src="https://github.com/user-attachments/assets/1fcb3230-e72d-4a2d-99b8-9125e924d2e8" />
